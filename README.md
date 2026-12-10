@@ -128,7 +128,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Kernel Agentic Access](https://apis.io/agentic-access/kernel/kernel-agentic-access/)
 
-#### JSON Schema (110)
+#### JSON Schema (125)
 
 The data models the API reads and writes.
 
@@ -157,7 +157,7 @@ The data models the API reads and writes.
 - [ClickMouseRequest](https://apis.io/schemas/kernel/kernel-click-mouse-request/)
 - [ConfigRegistryAnalysisSummary](https://apis.io/schemas/kernel/kernel-config-registry-analysis-summary/)
 - [ConfigRegistryLookupRequest](https://apis.io/schemas/kernel/kernel-config-registry-lookup-request/)
-- …and 85 more published on APIs.io
+- …and 100 more published on APIs.io
 
 #### JSON-LD (1)
 
